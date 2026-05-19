@@ -2,7 +2,7 @@
 
 Scrapes institution data from the NCTE (National Council for Teacher Education) website for Andhra Pradesh and filters institutions with **Withdrawal** or **Restoration/Continuation** order types.
 
-> This data was collected for further research in **markets and commons** — specifically to understand regulatory patterns in teacher education institutions.
+> This data was collected for further research in **Markets and Commons** — specifically to understand regulatory patterns in teacher education institutions.
 
 ## Source URL
 
